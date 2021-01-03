@@ -17,7 +17,7 @@
 The structure is provided as above.
 
 A short summary is
-- `Rakefile` is a script for creating a template post.  Typing command `rake post title = 'title' subtitle = 'subtitle' ` on the terminal will automatically create a post under the `_post` directory.
+- `Rakefile` is a script for creating a template post.  Typing command `rake post title = 'title' subtitle = 'subtitle'` on the terminal will automatically create a post under the `_post` directory.
 
 - `_config.yml` is the config file for the project to build.  This includes some settings including blog name, syntax highlight, gem file exec.
 
