@@ -29,7 +29,5 @@ A short summary is
 
 - `_site` stores posts from `_posts` rendered in the HTML.  **Never** push anything to the `_site` this has been forbidden by the `.gitignore`.  Also, the server takes the responsibility for rendering, so the `_site` should always be empty.
 
-
-
-
+This project uses Jekyll for building the website.  Jekyll uses the Liquid template for dynamically rendering websites.  More info can be revealed on [official documentation](https://shopify.github.io/liquid/)
 
